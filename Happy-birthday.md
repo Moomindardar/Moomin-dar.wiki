@@ -1,0 +1,6 @@
+WELCOME
+ to the Moomin-dar wiki!
+
+HAPPY BIRTHDAY DO YOU 
+ HAPPY BIRTHDAY DO YOU 
+   I AM BACK 😈
